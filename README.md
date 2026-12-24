@@ -1,17 +1,48 @@
-# Olá, eu sou Igor Dutra 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-escuro.svg">
+  <img src="banner-claro.svg" alt="Igor Dutra: sites, sistemas e automações com IA. Natal, Rio Grande do Norte." width="100%">
+</picture>
 
-Empreendedor e criador de produtos digitais em **Natal/RN**. Construo SaaS, sites, web apps, sistemas internos e automações com IA, usando IA como principal ferramenta de desenvolvimento — com foco em arquitetura, qualidade de engenharia e viabilidade comercial.
+Sou empreendedor e crio produtos digitais em **Natal/RN**: sites, sistemas internos, SaaS e automações com IA. Uso IA como principal ferramenta de desenvolvimento, com atenção à arquitetura, à qualidade do código e ao resultado comercial.
 
-Estudante na Uninassau Natal · Fundador da **Dunnacode**
+Fundador da [**Dunnacode**](https://dunnacode.com.br) e estudante na Uninassau Natal.
 
-## O que eu construo
+[![Portfólio](https://img.shields.io/badge/Portfólio-0C6A86?style=for-the-badge)](https://igordutradev.github.io)
+[![Dunnacode](https://img.shields.io/badge/Dunnacode-2C7A58?style=for-the-badge)](https://dunnacode.com.br)
+[![Instagram](https://img.shields.io/badge/Instagram-CF3D24?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_igor.dutra)
 
-- **Plataformas SaaS e sistemas internos** — CRM e sistemas de gestão
-- **Sites institucionais e landing pages** de alto padrão para empresas e profissionais
-- **Automações e fluxos com agentes de IA**
-- **Ferramentas de engenharia** para desenvolvimento assistido por IA (skills, plugins e governança)
+## Projetos no ar
 
-## Stack
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://envios084.com.br"><img src="https://igordutradev.github.io/img/envios084.webp" alt="Página inicial da Envios084"></a>
+      <br><b><a href="https://envios084.com.br">Envios084</a></b>
+      <br>Envios nacionais e internacionais, com cotação pelo WhatsApp.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://universallogtransportes.com.br"><img src="https://igordutradev.github.io/img/universallog.webp" alt="Página inicial da Universal Log"></a>
+      <br><b><a href="https://universallogtransportes.com.br">Universal Log</a></b>
+      <br>Transportes urgentes e soluções logísticas em Natal/RN.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.cariparty.com.br"><img src="https://igordutradev.github.io/img/cariparty.webp" alt="Página inicial da Cariparty"></a>
+      <br><b><a href="https://www.cariparty.com.br">Cariparty</a></b>
+      <br>Página de um evento de música em Parnamirim/RN.
+    </td>
+  </tr>
+</table>
+
+## Outros trabalhos
+
+| Projeto | O que é |
+| --- | --- |
+| **Sistema Dunnacode** *(privado)* | Sistema interno com CRM, qualificação, reuniões, projetos e auditoria |
+| **Project Titan** *(privado)* | Aplicativo de Windows para análise e otimização de desempenho em jogos, em Rust |
+| **Dutra Skills** *(privado)* | Biblioteca de plugins e skills de engenharia para agentes de IA |
+| **Portfólio Ana Julia** *(privado)* | Portfólio pessoal com animações, em React e Framer Motion |
+
+## Com o que trabalho
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
@@ -22,26 +53,3 @@ Estudante na Uninassau Natal · Fundador da **Dunnacode**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-
-## Projetos em destaque
-
-- **[Universal Log](https://github.com/igordutradev/universal-log)** — site institucional de transportes urgentes e soluções logísticas em Natal/RN (TanStack + TypeScript)
-- **[Envios084](https://github.com/igordutradev/envios-084)** — envios nacionais e internacionais com cotação rápida via WhatsApp (TanStack + TypeScript)
-- **[Helano Carvalho](https://github.com/igordutradev/helano-carvalho)** — site institucional de advocacia corporativa (React + Vite)
-- **[Portfólio Ana Julia](https://github.com/igordutradev/portfolio-ana-julia)** — portfólio pessoal com animações (React + Framer Motion)
-- **Project Titan** *(privado)* — plataforma desktop Windows de gaming intelligence e otimização de performance (Rust)
-- **Dutra Skills** *(privado)* — biblioteca de plugins e skills de engenharia para agentes de IA
-- **Dunnacode Sistema** *(privado)* — sistema interno com CRM, qualificação, reuniões, projetos e auditoria
-
-## Estatísticas
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=igordutradev&show_icons=true&theme=default&locale=pt-br)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=igordutradev&layout=compact&theme=default&locale=pt-br)
-
-## Contato
-
-- Instagram: [@_igor.dutra](https://www.instagram.com/_igor.dutra)
-
----
-
-📍 Natal, RN — Brasil
