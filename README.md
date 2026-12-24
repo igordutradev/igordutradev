@@ -15,20 +15,27 @@ Fundador da [**Dunnacode**](https://dunnacode.com.br) e estudante na Uninassau N
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://envios084.com.br"><img src="https://igordutradev.github.io/img/envios084.webp" alt="Página inicial da Envios084"></a>
       <br><b><a href="https://envios084.com.br">Envios084</a></b>
       <br>Envios nacionais e internacionais, com cotação pelo WhatsApp.
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://universallogtransportes.com.br"><img src="https://igordutradev.github.io/img/universallog.webp" alt="Página inicial da Universal Log"></a>
       <br><b><a href="https://universallogtransportes.com.br">Universal Log</a></b>
       <br>Transportes urgentes e soluções logísticas em Natal/RN.
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://www.cariparty.com.br"><img src="https://igordutradev.github.io/img/cariparty.webp" alt="Página inicial da Cariparty"></a>
       <br><b><a href="https://www.cariparty.com.br">Cariparty</a></b>
       <br>Página de um evento de música em Parnamirim/RN.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://dunnacode.com.br"><img src="https://igordutradev.github.io/img/dunnacode.webp" alt="Página inicial da Dunnacode"></a>
+      <br><b><a href="https://dunnacode.com.br">Dunnacode</a></b>
+      <br>Minha empresa: landing pages, sites, sistemas e identidades visuais.
     </td>
   </tr>
 </table>
