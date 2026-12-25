@@ -1,61 +1,36 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-escuro.svg">
-  <img src="banner-claro.svg" alt="Igor Dutra: sites, sistemas e automações com IA. Natal, Rio Grande do Norte." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="visual/nome-escuro.svg">
+  <img src="visual/nome-claro.svg" alt="Igor Dutra" width="100%">
 </picture>
 
-Sou empreendedor e crio produtos digitais em **Natal/RN**: sites, sistemas internos, SaaS e automações com IA. Uso IA como principal ferramenta de desenvolvimento, com atenção à arquitetura, à qualidade do código e ao resultado comercial.
+### Sites, sistemas e automações com IA, feitos em Natal
 
-Fundador da [**Dunnacode**](https://dunnacode.com.br) e estudante na Uninassau Natal.
+Sou fundador da [Dunnacode](https://dunnacode.com.br) e estudante na Uninassau Natal. Crio produtos digitais para empresas e profissionais, com atenção à arquitetura, à qualidade do código e ao resultado comercial. Uso IA como principal ferramenta de desenvolvimento.
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-0C6A86?style=for-the-badge)](https://igordutradev.github.io)
-[![Dunnacode](https://img.shields.io/badge/Dunnacode-2C7A58?style=for-the-badge)](https://dunnacode.com.br)
-[![Instagram](https://img.shields.io/badge/Instagram-CF3D24?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_igor.dutra)
+<a href="https://igordutradev.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="visual/bt-portfolio-escuro.svg"><img src="visual/bt-portfolio-claro.svg" alt="Ver o portfólio" height="48"></picture></a>
+<a href="https://dunnacode.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="visual/bt-dunnacode-escuro.svg"><img src="visual/bt-dunnacode-claro.svg" alt="Dunnacode" height="48"></picture></a>
+<a href="https://www.instagram.com/_igor.dutra"><picture><source media="(prefers-color-scheme: dark)" srcset="visual/bt-instagram-escuro.svg"><img src="visual/bt-instagram-claro.svg" alt="Instagram" height="48"></picture></a>
 
-## Projetos no ar
+### Projetos no ar
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://envios084.com.br"><img src="https://igordutradev.github.io/img/envios084.webp" alt="Página inicial da Envios084"></a>
-      <br><b><a href="https://envios084.com.br">Envios084</a></b>
-      <br>Envios nacionais e internacionais, com cotação pelo WhatsApp.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://universallogtransportes.com.br"><img src="https://igordutradev.github.io/img/universallog.webp" alt="Página inicial da Universal Log"></a>
-      <br><b><a href="https://universallogtransportes.com.br">Universal Log</a></b>
-      <br>Transportes urgentes e soluções logísticas em Natal/RN.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.cariparty.com.br"><img src="https://igordutradev.github.io/img/cariparty.webp" alt="Página inicial da Cariparty"></a>
-      <br><b><a href="https://www.cariparty.com.br">Cariparty</a></b>
-      <br>Página de um evento de música em Parnamirim/RN.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://dunnacode.com.br"><img src="https://igordutradev.github.io/img/dunnacode.webp" alt="Página inicial da Dunnacode"></a>
-      <br><b><a href="https://dunnacode.com.br">Dunnacode</a></b>
-      <br>Minha empresa: landing pages, sites, sistemas e identidades visuais.
-    </td>
-  </tr>
-</table>
+<a href="https://envios084.com.br"><img src="visual/envios084.webp" alt="Envios084: envios nacionais e internacionais" width="410"></a>
+<a href="https://universallogtransportes.com.br"><img src="visual/universallog.webp" alt="Universal Log: transportes urgentes e logística" width="410"></a>
+<a href="https://www.cariparty.com.br"><img src="visual/cariparty.webp" alt="Cariparty: evento de música em Parnamirim/RN" width="410"></a>
+<a href="https://dunnacode.com.br"><img src="visual/dunnacode.webp" alt="Dunnacode: minha empresa" width="410"></a>
 
-## Outros trabalhos
+### Outros trabalhos
 
-| Projeto | O que é |
-| --- | --- |
-| **Sistema Dunnacode** *(privado)* | Sistema interno com CRM, qualificação, reuniões, projetos e auditoria |
-| **Dutra Skills** *(privado)* | Biblioteca de plugins e skills de engenharia para agentes de IA |
-| **Portfólio Ana Julia** *(privado)* | Portfólio pessoal com animações, em React e Framer Motion |
+**Dutra Skills** (privado)<br>Biblioteca de plugins e skills de engenharia para agentes de IA.
 
-## Com o que trabalho
+**Portfólio** (privado)<br>Portfólio pessoal com animações, em React e Framer Motion.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![TanStack](https://img.shields.io/badge/TanStack-FF4154?style=flat&logo=reactquery&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+### Com o que trabalho
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visual/tecnologias-escuro.svg">
+  <img src="visual/tecnologias-claro.svg" alt="TypeScript, React, Next.js, TanStack, Tailwind CSS, Supabase, PostgreSQL, Rust e Python" width="100%">
+</picture>
+
+<br>
+
+<a href="https://www.instagram.com/_igor.dutra"><img src="visual/contato.svg" alt="Tem um projeto em mente? Me chame no Instagram e conte o que você precisa." width="100%"></a>
