@@ -13,20 +13,16 @@ Sou fundador da [Dunnacode](https://dunnacode.com.br) e estudante na Uninassau N
 
 ### Projetos no ar
 
-<!-- projetos -->
 <a href="https://envios084.com.br"><img src="visual/envios084.webp" alt="Envios084: envios nacionais e internacionais" width="410"></a>
 <a href="https://universallogtransportes.com.br"><img src="visual/universallog.webp" alt="Universal Log: transportes urgentes e logística" width="410"></a>
 <a href="https://www.cariparty.com.br"><img src="visual/cariparty.webp" alt="Cariparty: evento de música em Parnamirim/RN" width="410"></a>
 <a href="https://dunnacode.com.br"><img src="visual/dunnacode.webp" alt="Dunnacode: minha empresa" width="410"></a>
-<!-- /projetos -->
 
 ### Outros trabalhos
 
-<!-- outros -->
 **Dutra Skills** (privado)<br>Biblioteca de plugins e skills de engenharia para agentes de IA.
 
 **Portfólio** (privado)<br>Portfólio pessoal com animações, em React e Framer Motion.
-<!-- /outros -->
 
 ### Com o que trabalho
 
