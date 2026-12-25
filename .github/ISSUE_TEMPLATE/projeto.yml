@@ -1,0 +1,48 @@
+name: Projeto novo no portfólio
+description: Põe um projeto no site e no perfil do GitHub. Tudo o que você escrever aqui fica público.
+title: "Projeto: "
+body:
+  - type: dropdown
+    id: acao
+    attributes:
+      label: O que fazer
+      options:
+        - Colocar ou atualizar
+        - Tirar
+      default: 0
+    validations:
+      required: true
+  - type: input
+    id: nome
+    attributes:
+      label: Nome do projeto
+      placeholder: Envios084
+    validations:
+      required: true
+  - type: input
+    id: endereco
+    attributes:
+      label: Endereço
+      description: Com endereço, vira um cartão com fotos do site, tiradas sozinhas. Sem endereço, entra em Outros trabalhos.
+      placeholder: https://
+  - type: input
+    id: frase
+    attributes:
+      label: Frase curta
+      description: Aparece embaixo do nome. Até umas 40 letras.
+      placeholder: Envios nacionais e internacionais
+  - type: textarea
+    id: texto
+    attributes:
+      label: Texto da página
+      description: Opcional. Linhas que começam com um traço viram lista. Vazio, uso a descrição que o próprio site publica.
+  - type: input
+    id: cor
+    attributes:
+      label: Cor
+      description: "Opcional, como #1f7a4d. Vazio, pego uma cor do próprio site."
+  - type: textarea
+    id: imagem
+    attributes:
+      label: Imagem
+      description: Opcional. Arraste aqui uma imagem para usar no lugar da foto do site, por exemplo quando o sistema pede senha.

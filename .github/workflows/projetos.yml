@@ -1,0 +1,50 @@
+# Lê o formulário "Projeto novo no portfólio", tira as fotos do site e atualiza a lista e o README.
+# Usa só a permissão que o próprio GitHub dá a este repositório, sem senha nem serviço pago.
+name: Projetos do portfólio
+on:
+  issues:
+    types: [opened, reopened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: projetos
+jobs:
+  atualiza:
+    # só vale formulário aberto pelo dono do perfil
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Projeto')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Monta o projeto
+        id: monta
+        run: node projetos/ferramentas/atualiza.mjs
+      - name: Salva
+        if: steps.monta.outcome == 'success'
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md projetos
+          git diff --cached --quiet && exit 0
+          git commit -q -m "docs: atualiza os projetos do portfólio"
+          git push "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:${{ github.event.repository.default_branch }}
+      - name: Responde no formulário
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMERO: ${{ github.event.issue.number }}
+          DEU: ${{ job.status }}
+        run: |
+          [ "$DEU" = success ] || printf '\nNada mudou nas páginas. Corrija o formulário e reabra, ou me peça ajuda.\n' >> resposta.md
+          [ -s resposta.md ] || echo "Algo falhou e nada mudou nas páginas." > resposta.md
+          gh issue comment "$NUMERO" --repo "$GITHUB_REPOSITORY" --body-file resposta.md
+          gh issue close "$NUMERO" --repo "$GITHUB_REPOSITORY"
