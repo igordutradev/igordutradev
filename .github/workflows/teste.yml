@@ -17,6 +17,7 @@ jobs:
         with:
           node-version: 22
       - run: |
+          set +e
           cp projetos/ferramentas/atualiza.mjs /tmp/normal.mjs
           IMG="data:image/webp;base64,$(base64 -w0 visual/dunnacode.webp)"
           for i in 1 2 3 4 6 5; do
