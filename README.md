@@ -45,7 +45,6 @@ Fundador da [**Dunnacode**](https://dunnacode.com.br) e estudante na Uninassau N
 | Projeto | O que é |
 | --- | --- |
 | **Sistema Dunnacode** *(privado)* | Sistema interno com CRM, qualificação, reuniões, projetos e auditoria |
-| **Project Titan** *(privado)* | Aplicativo de Windows para análise e otimização de desempenho em jogos, em Rust |
 | **Dutra Skills** *(privado)* | Biblioteca de plugins e skills de engenharia para agentes de IA |
 | **Portfólio Ana Julia** *(privado)* | Portfólio pessoal com animações, em React e Framer Motion |
 
